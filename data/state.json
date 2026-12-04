@@ -88,6 +88,7 @@
    "https://openrouter.ai/blog/case-studies/how-an-ai-sales-agent-saved-our-sales-team-600-hours-a-month/",
    "https://openrouter.ai/blog/insights/agent-frameworks-compared-tool-calling-schema-handling/",
    "https://openrouter.ai/blog/insights/agentic-ai-governance/",
+   "https://openrouter.ai/blog/insights/ai-coding-agents/",
    "https://openrouter.ai/blog/insights/ai-data-residency/",
    "https://openrouter.ai/blog/insights/ai-governance-checklist/",
    "https://openrouter.ai/blog/insights/best-ocr-model/",
@@ -136,6 +137,7 @@
    "https://openrouter.ai/blog/insights/what-is-jev/",
    "https://openrouter.ai/blog/insights/why-openrouter-for-deepseek/",
    "https://openrouter.ai/blog/insights/zero-data-retention/",
+   "https://openrouter.ai/blog/tutorials/agent-memory/",
    "https://openrouter.ai/blog/tutorials/agent-sdk-with-callmodel/",
    "https://openrouter.ai/blog/tutorials/agent-tracing/",
    "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/",
@@ -175,6 +177,7 @@
    "https://openrouter.ai/blog/tutorials/langchain-chatopenrouter-setup/",
    "https://openrouter.ai/blog/tutorials/llm-api-rate-limits/",
    "https://openrouter.ai/blog/tutorials/llm-as-a-judge-evaluate-ai-agents/",
+   "https://openrouter.ai/blog/tutorials/llm-cost-per-customer/",
    "https://openrouter.ai/blog/tutorials/model-routing-for-support-bots-cheap-first-faq-handling/",
    "https://openrouter.ai/blog/tutorials/nano-banana/",
    "https://openrouter.ai/blog/tutorials/openclaw-openrouter/",
@@ -195,29 +198,31 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-03T06:25:33Z"
+  "updated": "2026-12-04T07:34:06Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2607.09015",
+   "https://arxiv.org/abs/2609.22789",
    "https://arxiv.org/abs/2611.40240",
-   "https://arxiv.org/abs/2611.40248",
-   "https://arxiv.org/abs/2611.41582",
    "https://arxiv.org/abs/2611.41696",
-   "https://arxiv.org/abs/2611.41771",
-   "https://arxiv.org/abs/2611.41797",
-   "https://arxiv.org/abs/2611.41846",
-   "https://arxiv.org/abs/2611.41862",
-   "https://arxiv.org/abs/2612.00862",
-   "https://arxiv.org/abs/2612.01473",
    "https://arxiv.org/abs/2612.01881",
    "https://arxiv.org/abs/2612.02036",
-   "https://arxiv.org/abs/2612.02084",
    "https://arxiv.org/abs/2612.02332",
    "https://arxiv.org/abs/2612.02428",
-   "https://arxiv.org/abs/2612.02442"
+   "https://arxiv.org/abs/2612.02442",
+   "https://arxiv.org/abs/2612.02557",
+   "https://arxiv.org/abs/2612.03144",
+   "https://arxiv.org/abs/2612.03329",
+   "https://arxiv.org/abs/2612.03534",
+   "https://arxiv.org/abs/2612.03730",
+   "https://arxiv.org/abs/2612.03734",
+   "https://arxiv.org/abs/2612.03945",
+   "https://arxiv.org/abs/2612.04113",
+   "https://arxiv.org/abs/2612.04174",
+   "https://arxiv.org/abs/2612.04257",
+   "https://arxiv.org/abs/2612.04358"
   ],
-  "updated": "2026-12-03T06:25:33Z"
+  "updated": "2026-12-04T07:34:06Z"
  },
  "Claude Academy": {
   "seen": [
@@ -251,10 +256,11 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-03T06:25:34Z"
+  "updated": "2026-12-04T07:34:06Z"
  },
  "Anthropic Research": {
   "seen": [
+   "https://www.anthropic.com/research/2026-midterms",
    "https://www.anthropic.com/research/81k-economics",
    "https://www.anthropic.com/research/AI-assistance-coding-skills",
    "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
@@ -375,6 +381,7 @@
    "https://www.anthropic.com/research/global-workspace",
    "https://www.anthropic.com/research/golden-gate-claude",
    "https://www.anthropic.com/research/harness-design-long-running-apps",
+   "https://www.anthropic.com/research/honeytokens",
    "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
    "https://www.anthropic.com/research/how-australia-uses-claude",
    "https://www.anthropic.com/research/how-canada-uses-claude",
@@ -481,7 +488,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-03T06:25:34Z"
+  "updated": "2026-12-04T07:34:06Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -586,7 +593,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-03T06:25:34Z"
+  "updated": "2026-12-04T07:34:07Z"
  },
  "Hugging Face": {
   "seen": [
@@ -659,6 +666,7 @@
    "https://huggingface.co/blog/accelerated-inference",
    "https://huggingface.co/blog/accelerating-pytorch",
    "https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini",
+   "https://huggingface.co/blog/agent-evals-on-the-hub",
    "https://huggingface.co/blog/agent-glossary",
    "https://huggingface.co/blog/agent-intrusion-technical-timeline",
    "https://huggingface.co/blog/agentic-evals",
@@ -675,7 +683,7 @@
    "https://huggingface.co/blog/aivsai",
    "https://huggingface.co/blog/allenai/benchmirt",
    "https://huggingface.co/blog/allenai/discoformer",
-   "https://huggingface.co/blog/allenai/molmoweb2",
+   "https://huggingface.co/blog/allenai/molmo3",
    "https://huggingface.co/blog/allenai/olmoearth-embeddings",
    "https://huggingface.co/blog/allenai/olmoearth-v1-1",
    "https://huggingface.co/blog/amazon/foundation-model-building-blocks",
@@ -1280,6 +1288,7 @@
    "https://huggingface.co/blog/qvac/botpsy",
    "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "https://huggingface.co/blog/qwen-3-chat-template-deep-dive",
+   "https://huggingface.co/blog/qwen4",
    "https://huggingface.co/blog/ram-efficient-pytorch-fsdp",
    "https://huggingface.co/blog/rapidfireai",
    "https://huggingface.co/blog/ray-rag",
@@ -1516,7 +1525,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-03T06:25:34Z"
+  "updated": "2026-12-04T07:34:07Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1528,10 +1537,10 @@
    "https://simonwillison.net/2026/Dec/1/ty/",
    "https://simonwillison.net/2026/Dec/2/datasette-charts/",
    "https://simonwillison.net/2026/Dec/2/datasette/",
+   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
    "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "https://simonwillison.net/2026/Nov/23/ladybird/",
-   "https://simonwillison.net/2026/Nov/23/llm-glm/",
    "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
    "https://simonwillison.net/2026/Nov/24/datasette-agent/",
    "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
@@ -1551,7 +1560,7 @@
    "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
    "https://simonwillison.net/2026/Nov/30/week-progress/"
   ],
-  "updated": "2026-12-03T06:25:34Z"
+  "updated": "2026-12-04T07:34:07Z"
  },
  "Евгений Кузнецов": {
   "seen": [
