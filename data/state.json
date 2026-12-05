@@ -199,33 +199,33 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-05T06:23:14Z"
+  "updated": "2026-12-05T19:56:53Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2609.39265",
+   "https://arxiv.org/abs/2611.01724",
    "https://arxiv.org/abs/2611.41696",
    "https://arxiv.org/abs/2612.03329",
    "https://arxiv.org/abs/2612.03534",
    "https://arxiv.org/abs/2612.04113",
-   "https://arxiv.org/abs/2612.04257",
-   "https://arxiv.org/abs/2612.04358",
    "https://arxiv.org/abs/2612.04362",
    "https://arxiv.org/abs/2612.05524",
    "https://arxiv.org/abs/2612.05796",
-   "https://arxiv.org/abs/2612.05871",
    "https://arxiv.org/abs/2612.05953",
+   "https://arxiv.org/abs/2612.06003",
    "https://arxiv.org/abs/2612.06090",
    "https://arxiv.org/abs/2612.06161",
    "https://arxiv.org/abs/2612.06207",
    "https://arxiv.org/abs/2612.06223",
    "https://arxiv.org/abs/2612.06252",
+   "https://arxiv.org/abs/2612.06259",
    "https://arxiv.org/abs/2612.06280",
    "https://arxiv.org/abs/2612.06311",
-   "https://arxiv.org/abs/2612.06315",
+   "https://arxiv.org/abs/2612.06316",
+   "https://arxiv.org/abs/2612.06319",
    "https://arxiv.org/abs/2612.06322"
   ],
-  "updated": "2026-12-05T06:23:15Z"
+  "updated": "2026-12-05T19:56:53Z"
  },
  "Claude Academy": {
   "seen": [
@@ -259,7 +259,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-05T06:23:15Z"
+  "updated": "2026-12-05T19:56:53Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -492,7 +492,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-05T06:23:15Z"
+  "updated": "2026-12-05T19:56:54Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -597,7 +597,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-05T06:23:15Z"
+  "updated": "2026-12-05T19:56:54Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1530,7 +1530,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-05T06:23:15Z"
+  "updated": "2026-12-05T19:56:54Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1548,8 +1548,8 @@
    "https://simonwillison.net/2026/Dec/4/datasette-lite/",
    "https://simonwillison.net/2026/Dec/4/november/",
    "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
    "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
    "https://simonwillison.net/2026/Nov/25/datasette-charts/",
    "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
@@ -1565,7 +1565,7 @@
    "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
    "https://simonwillison.net/2026/Nov/30/week-progress/"
   ],
-  "updated": "2026-12-05T06:23:16Z"
+  "updated": "2026-12-05T19:56:54Z"
  },
  "Евгений Кузнецов": {
   "seen": [
