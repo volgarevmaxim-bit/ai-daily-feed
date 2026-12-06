@@ -199,11 +199,11 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-06T06:07:54Z"
+  "updated": "2026-12-06T19:56:26Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2602.23410",
+   "https://arxiv.org/abs/2610.23745",
    "https://arxiv.org/abs/2611.41696",
    "https://arxiv.org/abs/2612.03329",
    "https://arxiv.org/abs/2612.03534",
@@ -213,8 +213,7 @@
    "https://arxiv.org/abs/2612.05796",
    "https://arxiv.org/abs/2612.06003",
    "https://arxiv.org/abs/2612.06090",
-   "https://arxiv.org/abs/2612.06105",
-   "https://arxiv.org/abs/2612.06161",
+   "https://arxiv.org/abs/2612.06169",
    "https://arxiv.org/abs/2612.06207",
    "https://arxiv.org/abs/2612.06223",
    "https://arxiv.org/abs/2612.06252",
@@ -225,7 +224,7 @@
    "https://arxiv.org/abs/2612.06319",
    "https://arxiv.org/abs/2612.06322"
   ],
-  "updated": "2026-12-06T06:07:55Z"
+  "updated": "2026-12-06T19:56:27Z"
  },
  "Claude Academy": {
   "seen": [
@@ -259,7 +258,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-06T06:07:55Z"
+  "updated": "2026-12-06T19:56:27Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -492,7 +491,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-06T06:07:55Z"
+  "updated": "2026-12-06T19:56:27Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -597,7 +596,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-06T06:07:55Z"
+  "updated": "2026-12-06T19:56:27Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1530,7 +1529,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-06T06:07:56Z"
+  "updated": "2026-12-06T19:56:28Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1565,7 +1564,7 @@
    "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
    "https://simonwillison.net/2026/Nov/30/week-progress/"
   ],
-  "updated": "2026-12-06T06:07:56Z"
+  "updated": "2026-12-06T19:56:28Z"
  },
  "Евгений Кузнецов": {
   "seen": [
