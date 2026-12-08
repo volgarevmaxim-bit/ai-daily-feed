@@ -178,9 +178,11 @@
    "https://openrouter.ai/blog/tutorials/keep-your-agent-running-when-models-disappear/",
    "https://openrouter.ai/blog/tutorials/kilo-code-openrouter/",
    "https://openrouter.ai/blog/tutorials/langchain-chatopenrouter-setup/",
+   "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
    "https://openrouter.ai/blog/tutorials/llm-api-rate-limits/",
    "https://openrouter.ai/blog/tutorials/llm-as-a-judge-evaluate-ai-agents/",
    "https://openrouter.ai/blog/tutorials/llm-cost-per-customer/",
+   "https://openrouter.ai/blog/tutorials/llm-refusal-fallback/",
    "https://openrouter.ai/blog/tutorials/model-routing-for-support-bots-cheap-first-faq-handling/",
    "https://openrouter.ai/blog/tutorials/nano-banana/",
    "https://openrouter.ai/blog/tutorials/openclaw-openrouter/",
@@ -191,6 +193,7 @@
    "https://openrouter.ai/blog/tutorials/rag-evaluation/",
    "https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/",
    "https://openrouter.ai/blog/tutorials/reranking-rag/",
+   "https://openrouter.ai/blog/tutorials/semantic-caching/",
    "https://openrouter.ai/blog/tutorials/send-image-to-llm/",
    "https://openrouter.ai/blog/tutorials/sillytavern-openrouter/",
    "https://openrouter.ai/blog/tutorials/structured-output-llm/",
@@ -202,29 +205,32 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-07T06:36:56Z"
+  "updated": "2026-12-08T01:25:21Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2606.00123",
-   "https://arxiv.org/abs/2611.41696",
+   "https://arxiv.org/abs/2611.05202",
    "https://arxiv.org/abs/2612.03329",
-   "https://arxiv.org/abs/2612.03534",
    "https://arxiv.org/abs/2612.04113",
    "https://arxiv.org/abs/2612.04362",
+   "https://arxiv.org/abs/2612.05429",
    "https://arxiv.org/abs/2612.05524",
-   "https://arxiv.org/abs/2612.06090",
+   "https://arxiv.org/abs/2612.06021",
    "https://arxiv.org/abs/2612.06207",
    "https://arxiv.org/abs/2612.06223",
    "https://arxiv.org/abs/2612.06252",
-   "https://arxiv.org/abs/2612.06259",
-   "https://arxiv.org/abs/2612.06280",
    "https://arxiv.org/abs/2612.06311",
    "https://arxiv.org/abs/2612.06316",
    "https://arxiv.org/abs/2612.06319",
-   "https://arxiv.org/abs/2612.06322"
+   "https://arxiv.org/abs/2612.06322",
+   "https://arxiv.org/abs/2612.06391",
+   "https://arxiv.org/abs/2612.07444",
+   "https://arxiv.org/abs/2612.07853",
+   "https://arxiv.org/abs/2612.07890",
+   "https://arxiv.org/abs/2612.07966",
+   "https://arxiv.org/abs/2612.07984"
   ],
-  "updated": "2026-12-07T06:36:56Z"
+  "updated": "2026-12-08T01:25:21Z"
  },
  "Claude Academy": {
   "seen": [
@@ -258,7 +264,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-07T06:36:56Z"
+  "updated": "2026-12-08T01:25:22Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -456,6 +462,7 @@
    "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
    "https://www.anthropic.com/research/small-samples-poison",
    "https://www.anthropic.com/research/smart-contracts",
+   "https://www.anthropic.com/research/social-science-rct",
    "https://www.anthropic.com/research/softmax-linear-units",
    "https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai",
    "https://www.anthropic.com/research/statistical-approach-to-model-evals",
@@ -485,13 +492,14 @@
    "https://www.anthropic.com/research/vibe-physics",
    "https://www.anthropic.com/research/wellbeing-ai-use",
    "https://www.anthropic.com/research/what-work-can-robots-do",
+   "https://www.anthropic.com/research/working-papers/2026-03",
    "https://www.anthropic.com/research/working-with-ai",
    "https://www.anthropic.com/research/writing-tools-for-agents",
    "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-07T06:36:56Z"
+  "updated": "2026-12-08T01:25:22Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -596,7 +604,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-07T06:36:57Z"
+  "updated": "2026-12-08T01:25:22Z"
  },
  "Hugging Face": {
   "seen": [
@@ -959,6 +967,7 @@
    "https://huggingface.co/blog/habana-gaudi-2-bloom",
    "https://huggingface.co/blog/hardware-partners-program",
    "https://huggingface.co/blog/harness-adapters-at-scale",
+   "https://huggingface.co/blog/harness-adapters-for-all",
    "https://huggingface.co/blog/hello-hf-kernels",
    "https://huggingface.co/blog/helmet",
    "https://huggingface.co/blog/hf-bitsandbytes-integration",
@@ -1529,7 +1538,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-07T06:36:57Z"
+  "updated": "2026-12-08T01:25:22Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1553,8 +1562,8 @@
    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
    "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+   "https://simonwillison.net/2026/Dec/7/llm/",
+   "https://simonwillison.net/2026/Dec/7/transcribe-2/",
    "https://simonwillison.net/2026/Nov/27/datasette-charts/",
    "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -1564,7 +1573,7 @@
    "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
    "https://simonwillison.net/2026/Nov/30/week-progress/"
   ],
-  "updated": "2026-12-07T06:36:57Z"
+  "updated": "2026-12-08T01:25:22Z"
  },
  "Евгений Кузнецов": {
   "seen": [
