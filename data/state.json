@@ -207,32 +207,31 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-12T05:16:24Z"
+  "updated": "2026-12-12T21:41:28Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2605.14323",
+   "https://arxiv.org/abs/2608.22506",
    "https://arxiv.org/abs/2612.12474",
-   "https://arxiv.org/abs/2612.13385",
-   "https://arxiv.org/abs/2612.13552",
    "https://arxiv.org/abs/2612.14712",
    "https://arxiv.org/abs/2612.14811",
-   "https://arxiv.org/abs/2612.15069",
    "https://arxiv.org/abs/2612.15445",
-   "https://arxiv.org/abs/2612.15488",
    "https://arxiv.org/abs/2612.15631",
    "https://arxiv.org/abs/2612.16126",
    "https://arxiv.org/abs/2612.16256",
    "https://arxiv.org/abs/2612.16349",
+   "https://arxiv.org/abs/2612.16782",
+   "https://arxiv.org/abs/2612.16851",
+   "https://arxiv.org/abs/2612.16981",
    "https://arxiv.org/abs/2612.17172",
    "https://arxiv.org/abs/2612.17181",
-   "https://arxiv.org/abs/2612.17313",
+   "https://arxiv.org/abs/2612.17232",
    "https://arxiv.org/abs/2612.17324",
    "https://arxiv.org/abs/2612.17333",
    "https://arxiv.org/abs/2612.17335",
    "https://arxiv.org/abs/2612.17346"
   ],
-  "updated": "2026-12-12T05:16:24Z"
+  "updated": "2026-12-12T21:41:29Z"
  },
  "Claude Academy": {
   "seen": [
@@ -267,7 +266,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-12T05:16:24Z"
+  "updated": "2026-12-12T21:41:29Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -508,7 +507,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-12T05:16:24Z"
+  "updated": "2026-12-12T21:41:29Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -613,7 +612,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-12T05:16:24Z"
+  "updated": "2026-12-12T21:41:29Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1555,7 +1554,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-12T05:16:25Z"
+  "updated": "2026-12-12T21:41:29Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1590,7 +1589,7 @@
    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "https://simonwillison.net/2026/Dec/9/running-local-llms/"
   ],
-  "updated": "2026-12-12T05:16:25Z"
+  "updated": "2026-12-12T21:41:30Z"
  },
  "Евгений Кузнецов": {
   "seen": [
