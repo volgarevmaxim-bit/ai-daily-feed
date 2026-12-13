@@ -207,19 +207,19 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-12T21:41:28Z"
+  "updated": "2026-12-13T11:57:49Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2608.22506",
+   "https://arxiv.org/abs/2606.30058",
    "https://arxiv.org/abs/2612.12474",
    "https://arxiv.org/abs/2612.14712",
-   "https://arxiv.org/abs/2612.14811",
    "https://arxiv.org/abs/2612.15445",
    "https://arxiv.org/abs/2612.15631",
    "https://arxiv.org/abs/2612.16126",
    "https://arxiv.org/abs/2612.16256",
    "https://arxiv.org/abs/2612.16349",
+   "https://arxiv.org/abs/2612.16566",
    "https://arxiv.org/abs/2612.16782",
    "https://arxiv.org/abs/2612.16851",
    "https://arxiv.org/abs/2612.16981",
@@ -231,7 +231,7 @@
    "https://arxiv.org/abs/2612.17335",
    "https://arxiv.org/abs/2612.17346"
   ],
-  "updated": "2026-12-12T21:41:29Z"
+  "updated": "2026-12-13T11:57:50Z"
  },
  "Claude Academy": {
   "seen": [
@@ -266,7 +266,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-12T21:41:29Z"
+  "updated": "2026-12-13T11:57:50Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -507,7 +507,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-12T21:41:29Z"
+  "updated": "2026-12-13T11:57:50Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -612,7 +612,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-12T21:41:29Z"
+  "updated": "2026-12-13T11:57:50Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1554,7 +1554,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-12T21:41:29Z"
+  "updated": "2026-12-13T11:57:50Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1566,8 +1566,8 @@
    "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-   "https://simonwillison.net/2026/Dec/4/november/",
+   "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
    "https://simonwillison.net/2026/Dec/4/talk-python/",
    "https://simonwillison.net/2026/Dec/5/datasette-agent/",
    "https://simonwillison.net/2026/Dec/5/datasette-llm/",
@@ -1589,7 +1589,7 @@
    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "https://simonwillison.net/2026/Dec/9/running-local-llms/"
   ],
-  "updated": "2026-12-12T21:41:30Z"
+  "updated": "2026-12-13T11:57:51Z"
  },
  "Евгений Кузнецов": {
   "seen": [
@@ -1614,6 +1614,6 @@
    "https://eugenykuznetsov.substack.com/p/eve-online-google-deepmind-ccpfenris",
    "https://eugenykuznetsov.substack.com/p/f2b"
   ],
-  "updated": "2026-12-12T05:16:26Z"
+  "updated": "2026-12-13T11:57:52Z"
  }
 }
