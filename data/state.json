@@ -209,16 +209,14 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-16T16:46:41Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "alphaXiv Trending": {
   "seen": [
    "https://arxiv.org/abs/2612.21477",
    "https://arxiv.org/abs/2612.21970",
-   "https://arxiv.org/abs/2612.22068",
    "https://arxiv.org/abs/2612.22103",
    "https://arxiv.org/abs/2612.22238",
-   "https://arxiv.org/abs/2612.22457",
    "https://arxiv.org/abs/2612.22573",
    "https://arxiv.org/abs/2612.22806",
    "https://arxiv.org/abs/2612.22936",
@@ -226,13 +224,14 @@
    "https://arxiv.org/abs/2612.23293",
    "https://arxiv.org/abs/2612.23433",
    "https://arxiv.org/abs/2612.23541",
-   "https://arxiv.org/abs/2612.23888",
    "https://arxiv.org/abs/2612.24271",
+   "https://arxiv.org/abs/2612.24279",
    "https://arxiv.org/abs/2612.24740",
    "https://arxiv.org/abs/2612.24780",
+   "https://arxiv.org/abs/2612.25045",
    "https://arxiv.org/abs/2612.25139"
   ],
-  "updated": "2026-12-16T16:46:42Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "Claude Academy": {
   "seen": [
@@ -267,7 +266,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-16T16:46:42Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -510,11 +509,10 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-16T16:46:43Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "Google DeepMind": {
   "seen": [
-   "https://deepmind.google/blog/10-years-of-alphago/",
    "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
    "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms/",
    "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
@@ -579,6 +577,7 @@
    "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
    "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
    "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "https://deepmind.google/blog/introducing-gemini-omni/",
    "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model/",
    "https://deepmind.google/blog/introducing-google-antigravity-2-0/",
@@ -615,7 +614,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-16T16:46:43Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1561,7 +1560,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-16T16:46:43Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1586,8 +1585,8 @@
    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "https://simonwillison.net/2026/Dec/15/hn-50906511/",
    "https://simonwillison.net/2026/Dec/16/datasette/",
-   "https://simonwillison.net/2026/Dec/8/anthropic/",
-   "https://simonwillison.net/2026/Dec/8/datasette/",
+   "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+   "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
    "https://simonwillison.net/2026/Dec/8/earshot/",
    "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
@@ -1596,7 +1595,7 @@
    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "https://simonwillison.net/2026/Dec/9/running-local-llms/"
   ],
-  "updated": "2026-12-16T16:46:44Z"
+  "updated": "2026-12-16T23:48:22Z"
  },
  "Евгений Кузнецов": {
   "seen": [
@@ -1621,6 +1620,6 @@
    "https://eugenykuznetsov.substack.com/p/eve-online-google-deepmind-ccpfenris",
    "https://eugenykuznetsov.substack.com/p/f2b"
   ],
-  "updated": "2026-12-13T11:57:52Z"
+  "updated": "2026-12-16T23:48:23Z"
  }
 }
