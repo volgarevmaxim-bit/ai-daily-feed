@@ -209,27 +209,27 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-17T04:53:11Z"
+  "updated": "2026-12-17T12:30:28Z"
  },
  "alphaXiv Trending": {
   "seen": [
    "https://arxiv.org/abs/2612.21477",
    "https://arxiv.org/abs/2612.21970",
-   "https://arxiv.org/abs/2612.22238",
    "https://arxiv.org/abs/2612.22806",
-   "https://arxiv.org/abs/2612.22936",
    "https://arxiv.org/abs/2612.22951",
    "https://arxiv.org/abs/2612.23293",
    "https://arxiv.org/abs/2612.23433",
    "https://arxiv.org/abs/2612.23541",
-   "https://arxiv.org/abs/2612.24271",
    "https://arxiv.org/abs/2612.24279",
    "https://arxiv.org/abs/2612.24740",
-   "https://arxiv.org/abs/2612.24780",
    "https://arxiv.org/abs/2612.25045",
-   "https://arxiv.org/abs/2612.25139"
+   "https://arxiv.org/abs/2612.25139",
+   "https://arxiv.org/abs/2612.26114",
+   "https://arxiv.org/abs/2612.27110",
+   "https://arxiv.org/abs/2612.27228",
+   "https://arxiv.org/abs/2612.27231"
   ],
-  "updated": "2026-12-17T04:53:11Z"
+  "updated": "2026-12-17T12:30:28Z"
  },
  "Claude Academy": {
   "seen": [
@@ -264,7 +264,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-17T04:53:11Z"
+  "updated": "2026-12-17T12:30:28Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -507,7 +507,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-17T04:53:11Z"
+  "updated": "2026-12-17T12:30:28Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -612,7 +612,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-17T04:53:11Z"
+  "updated": "2026-12-17T12:30:28Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1558,7 +1558,7 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-17T04:53:12Z"
+  "updated": "2026-12-17T12:30:28Z"
  },
  "Simon Willison": {
   "seen": [
@@ -1592,7 +1592,7 @@
    "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "https://simonwillison.net/2026/Dec/9/running-local-llms/"
   ],
-  "updated": "2026-12-17T04:53:12Z"
+  "updated": "2026-12-17T12:30:29Z"
  },
  "Евгений Кузнецов": {
   "seen": [
@@ -1617,6 +1617,6 @@
    "https://eugenykuznetsov.substack.com/p/eve-online-google-deepmind-ccpfenris",
    "https://eugenykuznetsov.substack.com/p/f2b"
   ],
-  "updated": "2026-12-16T23:48:23Z"
+  "updated": "2026-12-17T12:30:30Z"
  }
 }
