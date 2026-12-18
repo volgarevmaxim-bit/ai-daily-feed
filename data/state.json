@@ -209,24 +209,23 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-18T04:13:02Z"
+  "updated": "2026-12-18T12:05:22Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2612.21970",
    "https://arxiv.org/abs/2612.24740",
    "https://arxiv.org/abs/2612.25280",
    "https://arxiv.org/abs/2612.25599",
    "https://arxiv.org/abs/2612.26114",
-   "https://arxiv.org/abs/2612.26961",
    "https://arxiv.org/abs/2612.27098",
-   "https://arxiv.org/abs/2612.27110",
    "https://arxiv.org/abs/2612.27214",
    "https://arxiv.org/abs/2612.27228",
    "https://arxiv.org/abs/2612.27229",
-   "https://arxiv.org/abs/2612.27231"
+   "https://arxiv.org/abs/2612.27231",
+   "https://arxiv.org/abs/2612.29238",
+   "https://arxiv.org/abs/2612.29408"
   ],
-  "updated": "2026-12-18T04:13:02Z"
+  "updated": "2026-12-18T12:05:23Z"
  },
  "Claude Academy": {
   "seen": [
@@ -261,7 +260,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-18T04:13:03Z"
+  "updated": "2026-12-18T12:05:23Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -504,7 +503,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-18T04:13:03Z"
+  "updated": "2026-12-18T12:05:23Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -609,7 +608,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-18T04:13:03Z"
+  "updated": "2026-12-18T12:05:23Z"
  },
  "Hugging Face": {
   "seen": [
@@ -1221,9 +1220,9 @@
    "https://huggingface.co/blog/nvidia/nemotron-3-5-content-safety",
    "https://huggingface.co/blog/nvidia/nemotron-3-nano-evaluation-recipe",
    "https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence",
-   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "https://huggingface.co/blog/nvidia/nemotron-personas-india",
    "https://huggingface.co/blog/nvidia/nemotron-personas-japan-ja",
+   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
    "https://huggingface.co/blog/nvidia/nvidia-cosmos-reason-2-brings-advanced-reasoning",
    "https://huggingface.co/blog/nvidia/nvidia-isaac-for-healthcare",
    "https://huggingface.co/blog/nxp/bringing-robotics-ai-to-embedded-platforms",
@@ -1558,12 +1557,10 @@
    "https://huggingface.co/blog/zero-shot-vqa-docmatix",
    "https://huggingface.co/blog/zerogpu-aoti"
   ],
-  "updated": "2026-12-18T04:13:03Z"
+  "updated": "2026-12-18T12:05:23Z"
  },
  "Simon Willison": {
   "seen": [
-   "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-   "https://simonwillison.net/2026/Dec/10/donate/",
    "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
    "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -1590,9 +1587,11 @@
    "https://simonwillison.net/2026/Dec/17/datasette-paper/",
    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
    "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-   "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+   "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
   ],
-  "updated": "2026-12-18T04:13:03Z"
+  "updated": "2026-12-18T12:05:23Z"
  },
  "Евгений Кузнецов": {
   "seen": [
