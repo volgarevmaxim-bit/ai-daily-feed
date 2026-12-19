@@ -209,24 +209,26 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-18T21:39:43Z"
+  "updated": "2026-12-19T04:08:19Z"
  },
  "alphaXiv Trending": {
   "seen": [
    "https://arxiv.org/abs/2612.25280",
    "https://arxiv.org/abs/2612.26114",
    "https://arxiv.org/abs/2612.27067",
-   "https://arxiv.org/abs/2612.27098",
    "https://arxiv.org/abs/2612.27231",
    "https://arxiv.org/abs/2612.27534",
    "https://arxiv.org/abs/2612.27713",
+   "https://arxiv.org/abs/2612.28126",
    "https://arxiv.org/abs/2612.28879",
    "https://arxiv.org/abs/2612.29238",
    "https://arxiv.org/abs/2612.29267",
+   "https://arxiv.org/abs/2612.29341",
+   "https://arxiv.org/abs/2612.29367",
    "https://arxiv.org/abs/2612.29408",
    "https://arxiv.org/abs/2612.29449"
   ],
-  "updated": "2026-12-18T21:39:43Z"
+  "updated": "2026-12-19T04:08:19Z"
  },
  "Claude Academy": {
   "seen": [
@@ -261,7 +263,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-18T21:39:43Z"
+  "updated": "2026-12-19T04:08:19Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -506,7 +508,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-18T21:39:43Z"
+  "updated": "2026-12-19T04:08:19Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -611,7 +613,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-18T21:39:43Z"
+  "updated": "2026-12-19T04:08:19Z"
  },
  "Hugging Face": {
   "seen": [
@@ -716,15 +718,11 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-18T21:39:43Z"
+  "updated": "2026-12-19T04:08:20Z"
  },
  "Simon Willison": {
   "seen": [
-   "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
    "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
    "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -745,12 +743,16 @@
    "https://simonwillison.net/2026/Dec/17/datasette-paper/",
    "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
    "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
    "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
    "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
    "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
   ],
-  "updated": "2026-12-18T21:39:44Z"
+  "updated": "2026-12-19T04:08:20Z"
  },
  "Евгений Кузнецов": {
   "seen": [
@@ -775,6 +777,6 @@
    "https://eugenykuznetsov.substack.com/p/eve-online-google-deepmind-ccpfenris",
    "https://eugenykuznetsov.substack.com/p/f2b"
   ],
-  "updated": "2026-12-18T21:39:45Z"
+  "updated": "2026-12-19T04:08:21Z"
  }
 }
