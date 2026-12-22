@@ -11,6 +11,7 @@
    "https://openrouter.ai/blog/announcements/author-pages-and-amazon-nova/",
    "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/",
    "https://openrouter.ai/blog/announcements/auto-exacto/",
+   "https://openrouter.ai/blog/announcements/batch-api-update/",
    "https://openrouter.ai/blog/announcements/batch-api/",
    "https://openrouter.ai/blog/announcements/better-insights-faster-metrics-and-new-developer-power-tools/",
    "https://openrouter.ai/blog/announcements/brand-refresh/",
@@ -214,27 +215,28 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-22T13:36:12Z"
+  "updated": "2026-12-22T22:47:48Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2612.28879",
-   "https://arxiv.org/abs/2612.29408",
-   "https://arxiv.org/abs/2612.29520",
-   "https://arxiv.org/abs/2612.30832",
-   "https://arxiv.org/abs/2612.31262",
-   "https://arxiv.org/abs/2612.31362",
-   "https://arxiv.org/abs/2612.31577",
    "https://arxiv.org/abs/2612.32473",
    "https://arxiv.org/abs/2612.32724",
-   "https://arxiv.org/abs/2612.33052",
-   "https://arxiv.org/abs/2612.33664",
    "https://arxiv.org/abs/2612.33920",
    "https://arxiv.org/abs/2612.33998",
-   "https://arxiv.org/abs/2612.34550",
-   "https://arxiv.org/abs/2612.34715"
+   "https://arxiv.org/abs/2612.34680",
+   "https://arxiv.org/abs/2612.34715",
+   "https://arxiv.org/abs/2612.34760",
+   "https://arxiv.org/abs/2612.34917",
+   "https://arxiv.org/abs/2612.35240",
+   "https://arxiv.org/abs/2612.35297",
+   "https://arxiv.org/abs/2612.35350",
+   "https://arxiv.org/abs/2612.35428",
+   "https://arxiv.org/abs/2612.35454",
+   "https://arxiv.org/abs/2612.35476",
+   "https://arxiv.org/abs/2612.35479",
+   "https://arxiv.org/abs/2612.35525"
   ],
-  "updated": "2026-12-22T13:36:13Z"
+  "updated": "2026-12-22T22:47:48Z"
  },
  "Claude Academy": {
   "seen": [
@@ -271,7 +273,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-22T13:36:13Z"
+  "updated": "2026-12-22T22:47:48Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -444,6 +446,7 @@
    "https://www.anthropic.com/research/nuclear-safeguards-for-ai",
    "https://www.anthropic.com/research/off-switch-dual-use",
    "https://www.anthropic.com/research/open-source-circuit-tracing",
+   "https://www.anthropic.com/research/oss-scanner-dec-2026",
    "https://www.anthropic.com/research/persona-selection-model",
    "https://www.anthropic.com/research/persona-vectors",
    "https://www.anthropic.com/research/petri-open-source-auditing",
@@ -507,6 +510,7 @@
    "https://www.anthropic.com/research/vibe-physics",
    "https://www.anthropic.com/research/wellbeing-ai-use",
    "https://www.anthropic.com/research/what-work-can-robots-do",
+   "https://www.anthropic.com/research/will-claude-discover-dark-matter",
    "https://www.anthropic.com/research/working-papers/2026-01",
    "https://www.anthropic.com/research/working-papers/2026-02",
    "https://www.anthropic.com/research/working-papers/2026-03",
@@ -518,7 +522,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-22T13:36:13Z"
+  "updated": "2026-12-22T22:47:48Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -537,6 +541,7 @@
    "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
    "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea/",
    "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
@@ -594,7 +599,6 @@
    "https://deepmind.google/blog/introducing-synthid-bio/",
    "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
    "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
-   "https://deepmind.google/blog/lyria-3-pro-create-longer-tracks-in-more/",
    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "https://deepmind.google/blog/making-it-easier-to-understand-how-content-was-created-and-edited/",
    "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
@@ -623,7 +627,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-22T13:36:13Z"
+  "updated": "2026-12-22T22:47:48Z"
  },
  "Hugging Face": {
   "seen": [
@@ -728,7 +732,7 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-22T13:36:13Z"
+  "updated": "2026-12-22T22:47:48Z"
  },
  "Simon Willison": {
   "seen": [
@@ -762,7 +766,7 @@
    "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "https://simonwillison.net/2026/Dec/21/datasette-files/"
   ],
-  "updated": "2026-12-22T13:36:13Z"
+  "updated": "2026-12-22T22:47:49Z"
  },
  "Евгений Кузнецов": {
   "seen": [
