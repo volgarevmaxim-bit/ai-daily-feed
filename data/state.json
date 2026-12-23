@@ -215,7 +215,7 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-22T22:47:48Z"
+  "updated": "2026-12-23T04:59:50Z"
  },
  "alphaXiv Trending": {
   "seen": [
@@ -236,7 +236,7 @@
    "https://arxiv.org/abs/2612.35479",
    "https://arxiv.org/abs/2612.35525"
   ],
-  "updated": "2026-12-22T22:47:48Z"
+  "updated": "2026-12-23T04:59:50Z"
  },
  "Claude Academy": {
   "seen": [
@@ -273,7 +273,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-22T22:47:48Z"
+  "updated": "2026-12-23T04:59:50Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -522,7 +522,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-22T22:47:48Z"
+  "updated": "2026-12-23T04:59:51Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -627,7 +627,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-22T22:47:48Z"
+  "updated": "2026-12-23T04:59:51Z"
  },
  "Hugging Face": {
   "seen": [
@@ -732,17 +732,12 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-22T22:47:48Z"
+  "updated": "2026-12-23T04:59:51Z"
  },
  "Simon Willison": {
   "seen": [
-   "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-   "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
    "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-   "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "https://simonwillison.net/2026/Dec/15/hn-50906511/",
    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "https://simonwillison.net/2026/Dec/16/datasette/",
    "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
@@ -764,9 +759,14 @@
    "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
    "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "https://simonwillison.net/2026/Dec/21/datasette-files/"
+   "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
   ],
-  "updated": "2026-12-22T22:47:49Z"
+  "updated": "2026-12-23T04:59:51Z"
  },
  "Евгений Кузнецов": {
   "seen": [
