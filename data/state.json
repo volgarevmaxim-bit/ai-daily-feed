@@ -215,30 +215,28 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-23T13:12:49Z"
+  "updated": "2026-12-23T22:38:16Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2612.33920",
    "https://arxiv.org/abs/2612.34628",
-   "https://arxiv.org/abs/2612.34680",
    "https://arxiv.org/abs/2612.34715",
-   "https://arxiv.org/abs/2612.34760",
-   "https://arxiv.org/abs/2612.34917",
+   "https://arxiv.org/abs/2612.35119",
    "https://arxiv.org/abs/2612.35197",
    "https://arxiv.org/abs/2612.35240",
-   "https://arxiv.org/abs/2612.35297",
    "https://arxiv.org/abs/2612.35350",
    "https://arxiv.org/abs/2612.35428",
-   "https://arxiv.org/abs/2612.35449",
    "https://arxiv.org/abs/2612.35454",
-   "https://arxiv.org/abs/2612.35476",
    "https://arxiv.org/abs/2612.35478",
    "https://arxiv.org/abs/2612.35479",
    "https://arxiv.org/abs/2612.35514",
-   "https://arxiv.org/abs/2612.35525"
+   "https://arxiv.org/abs/2612.36607",
+   "https://arxiv.org/abs/2612.37035",
+   "https://arxiv.org/abs/2612.37438",
+   "https://arxiv.org/abs/2612.37522",
+   "https://arxiv.org/abs/2612.37604"
   ],
-  "updated": "2026-12-23T13:12:49Z"
+  "updated": "2026-12-23T22:38:16Z"
  },
  "Claude Academy": {
   "seen": [
@@ -275,7 +273,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-23T13:12:50Z"
+  "updated": "2026-12-23T22:38:16Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -500,6 +498,7 @@
    "https://www.anthropic.com/research/the-anthropic-economic-index",
    "https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models",
    "https://www.anthropic.com/research/the-missing-map-of-the-sky",
+   "https://www.anthropic.com/research/tools-for-a-golden-library",
    "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models",
    "https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning",
    "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
@@ -524,7 +523,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-23T13:12:50Z"
+  "updated": "2026-12-23T22:38:17Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -629,7 +628,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-23T13:12:50Z"
+  "updated": "2026-12-23T22:38:17Z"
  },
  "Hugging Face": {
   "seen": [
@@ -734,7 +733,7 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-23T13:12:50Z"
+  "updated": "2026-12-23T22:38:17Z"
  },
  "Simon Willison": {
   "seen": [
@@ -768,7 +767,7 @@
    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
    "https://simonwillison.net/2026/Dec/23/boris-cherny/"
   ],
-  "updated": "2026-12-23T13:12:50Z"
+  "updated": "2026-12-23T22:38:17Z"
  },
  "Евгений Кузнецов": {
   "seen": [
