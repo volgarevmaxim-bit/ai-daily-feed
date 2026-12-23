@@ -215,28 +215,30 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-23T04:59:50Z"
+  "updated": "2026-12-23T13:12:49Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2612.32473",
-   "https://arxiv.org/abs/2612.32724",
    "https://arxiv.org/abs/2612.33920",
-   "https://arxiv.org/abs/2612.33998",
+   "https://arxiv.org/abs/2612.34628",
    "https://arxiv.org/abs/2612.34680",
    "https://arxiv.org/abs/2612.34715",
    "https://arxiv.org/abs/2612.34760",
    "https://arxiv.org/abs/2612.34917",
+   "https://arxiv.org/abs/2612.35197",
    "https://arxiv.org/abs/2612.35240",
    "https://arxiv.org/abs/2612.35297",
    "https://arxiv.org/abs/2612.35350",
    "https://arxiv.org/abs/2612.35428",
+   "https://arxiv.org/abs/2612.35449",
    "https://arxiv.org/abs/2612.35454",
    "https://arxiv.org/abs/2612.35476",
+   "https://arxiv.org/abs/2612.35478",
    "https://arxiv.org/abs/2612.35479",
+   "https://arxiv.org/abs/2612.35514",
    "https://arxiv.org/abs/2612.35525"
   ],
-  "updated": "2026-12-23T04:59:50Z"
+  "updated": "2026-12-23T13:12:49Z"
  },
  "Claude Academy": {
   "seen": [
@@ -273,7 +275,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-23T04:59:50Z"
+  "updated": "2026-12-23T13:12:50Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -522,7 +524,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-23T04:59:51Z"
+  "updated": "2026-12-23T13:12:50Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -627,7 +629,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-23T04:59:51Z"
+  "updated": "2026-12-23T13:12:50Z"
  },
  "Hugging Face": {
   "seen": [
@@ -732,11 +734,10 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-23T04:59:51Z"
+  "updated": "2026-12-23T13:12:50Z"
  },
  "Simon Willison": {
   "seen": [
-   "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
    "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "https://simonwillison.net/2026/Dec/16/datasette/",
@@ -764,9 +765,10 @@
    "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
    "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-   "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+   "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "https://simonwillison.net/2026/Dec/23/boris-cherny/"
   ],
-  "updated": "2026-12-23T04:59:51Z"
+  "updated": "2026-12-23T13:12:50Z"
  },
  "Евгений Кузнецов": {
   "seen": [
