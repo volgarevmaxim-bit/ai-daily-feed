@@ -215,14 +215,11 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-23T22:38:16Z"
+  "updated": "2026-12-24T05:06:52Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2612.34628",
-   "https://arxiv.org/abs/2612.34715",
    "https://arxiv.org/abs/2612.35119",
-   "https://arxiv.org/abs/2612.35197",
    "https://arxiv.org/abs/2612.35240",
    "https://arxiv.org/abs/2612.35350",
    "https://arxiv.org/abs/2612.35428",
@@ -234,9 +231,10 @@
    "https://arxiv.org/abs/2612.37035",
    "https://arxiv.org/abs/2612.37438",
    "https://arxiv.org/abs/2612.37522",
-   "https://arxiv.org/abs/2612.37604"
+   "https://arxiv.org/abs/2612.37604",
+   "https://arxiv.org/abs/2612.37752"
   ],
-  "updated": "2026-12-23T22:38:16Z"
+  "updated": "2026-12-24T05:06:52Z"
  },
  "Claude Academy": {
   "seen": [
@@ -273,7 +271,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-23T22:38:16Z"
+  "updated": "2026-12-24T05:06:52Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -523,7 +521,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-23T22:38:17Z"
+  "updated": "2026-12-24T05:06:53Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -628,7 +626,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-23T22:38:17Z"
+  "updated": "2026-12-24T05:06:53Z"
  },
  "Hugging Face": {
   "seen": [
@@ -733,11 +731,10 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-23T22:38:17Z"
+  "updated": "2026-12-24T05:06:53Z"
  },
  "Simon Willison": {
   "seen": [
-   "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "https://simonwillison.net/2026/Dec/16/datasette/",
    "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
@@ -765,9 +762,10 @@
    "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-   "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+   "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "https://simonwillison.net/2026/Dec/23/datasette-edit/"
   ],
-  "updated": "2026-12-23T22:38:17Z"
+  "updated": "2026-12-24T05:06:53Z"
  },
  "Евгений Кузнецов": {
   "seen": [
