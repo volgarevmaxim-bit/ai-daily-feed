@@ -215,7 +215,7 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-24T22:32:40Z"
+  "updated": "2026-12-25T04:53:33Z"
  },
  "alphaXiv Trending": {
   "seen": [
@@ -237,7 +237,7 @@
    "https://arxiv.org/abs/2612.39739",
    "https://arxiv.org/abs/2612.39740"
   ],
-  "updated": "2026-12-24T22:32:41Z"
+  "updated": "2026-12-25T04:53:34Z"
  },
  "Claude Academy": {
   "seen": [
@@ -274,7 +274,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-24T22:32:41Z"
+  "updated": "2026-12-25T04:53:34Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -524,7 +524,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-24T22:32:41Z"
+  "updated": "2026-12-25T04:53:34Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -629,7 +629,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-24T22:32:41Z"
+  "updated": "2026-12-25T04:53:34Z"
  },
  "Hugging Face": {
   "seen": [
@@ -734,12 +734,11 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-24T22:32:41Z"
+  "updated": "2026-12-25T04:53:34Z"
  },
  "Simon Willison": {
   "seen": [
    "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "https://simonwillison.net/2026/Dec/16/datasette/",
    "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
    "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
    "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
@@ -766,9 +765,10 @@
    "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
    "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
    "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-   "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+   "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "https://simonwillison.net/2026/Dec/24/dbshare-town/"
   ],
-  "updated": "2026-12-24T22:32:41Z"
+  "updated": "2026-12-25T04:53:34Z"
  },
  "Евгений Кузнецов": {
   "seen": [
@@ -793,6 +793,6 @@
    "https://eugenykuznetsov.substack.com/p/eve-online-google-deepmind-ccpfenris",
    "https://eugenykuznetsov.substack.com/p/f2b"
   ],
-  "updated": "2026-12-21T04:18:49Z"
+  "updated": "2026-12-25T04:53:35Z"
  }
 }
