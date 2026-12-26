@@ -215,7 +215,7 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-25T22:31:40Z"
+  "updated": "2026-12-26T04:51:08Z"
  },
  "alphaXiv Trending": {
   "seen": [
@@ -223,13 +223,13 @@
    "https://arxiv.org/abs/2612.37755",
    "https://arxiv.org/abs/2612.38225",
    "https://arxiv.org/abs/2612.38337",
-   "https://arxiv.org/abs/2612.38661",
    "https://arxiv.org/abs/2612.39090",
-   "https://arxiv.org/abs/2612.39594",
    "https://arxiv.org/abs/2612.39739",
+   "https://arxiv.org/abs/2612.39768",
    "https://arxiv.org/abs/2612.40532",
    "https://arxiv.org/abs/2612.41057",
    "https://arxiv.org/abs/2612.41291",
+   "https://arxiv.org/abs/2612.41368",
    "https://arxiv.org/abs/2612.41421",
    "https://arxiv.org/abs/2612.41432",
    "https://arxiv.org/abs/2612.41443",
@@ -237,7 +237,7 @@
    "https://arxiv.org/abs/2612.41450",
    "https://arxiv.org/abs/2612.41456"
   ],
-  "updated": "2026-12-25T22:31:41Z"
+  "updated": "2026-12-26T04:51:08Z"
  },
  "Claude Academy": {
   "seen": [
@@ -274,7 +274,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-25T22:31:41Z"
+  "updated": "2026-12-26T04:51:08Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -524,7 +524,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-25T22:31:41Z"
+  "updated": "2026-12-26T04:51:08Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -629,7 +629,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-25T22:31:41Z"
+  "updated": "2026-12-26T04:51:08Z"
  },
  "Hugging Face": {
   "seen": [
@@ -734,7 +734,7 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-25T22:31:41Z"
+  "updated": "2026-12-26T04:51:09Z"
  },
  "Simon Willison": {
   "seen": [
@@ -768,7 +768,7 @@
    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
    "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
   ],
-  "updated": "2026-12-25T22:31:41Z"
+  "updated": "2026-12-26T04:51:09Z"
  },
  "Евгений Кузнецов": {
   "seen": [
