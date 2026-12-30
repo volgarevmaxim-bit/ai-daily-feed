@@ -215,28 +215,28 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-30T05:14:01Z"
+  "updated": "2026-12-30T13:45:28Z"
  },
  "alphaXiv Trending": {
   "seen": [
-   "https://arxiv.org/abs/2612.43279",
-   "https://arxiv.org/abs/2612.44071",
    "https://arxiv.org/abs/2612.44088",
    "https://arxiv.org/abs/2612.44265",
-   "https://arxiv.org/abs/2612.44312",
    "https://arxiv.org/abs/2612.44397",
-   "https://arxiv.org/abs/2612.44685",
    "https://arxiv.org/abs/2612.44721",
    "https://arxiv.org/abs/2612.44926",
-   "https://arxiv.org/abs/2612.44936",
    "https://arxiv.org/abs/2612.45136",
    "https://arxiv.org/abs/2612.45193",
    "https://arxiv.org/abs/2612.45258",
    "https://arxiv.org/abs/2612.45317",
    "https://arxiv.org/abs/2612.45318",
-   "https://arxiv.org/abs/2612.45358"
+   "https://arxiv.org/abs/2612.45377",
+   "https://arxiv.org/abs/2612.45408",
+   "https://arxiv.org/abs/2612.45759",
+   "https://arxiv.org/abs/2612.45905",
+   "https://arxiv.org/abs/2612.46308",
+   "https://arxiv.org/abs/2612.46915"
   ],
-  "updated": "2026-12-30T05:14:02Z"
+  "updated": "2026-12-30T13:45:29Z"
  },
  "Claude Academy": {
   "seen": [
@@ -273,7 +273,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-30T05:14:03Z"
+  "updated": "2026-12-30T13:45:29Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -523,7 +523,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-30T05:14:03Z"
+  "updated": "2026-12-30T13:45:29Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -628,7 +628,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-30T05:14:03Z"
+  "updated": "2026-12-30T13:45:29Z"
  },
  "Hugging Face": {
   "seen": [
@@ -733,14 +733,13 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-30T05:14:03Z"
+  "updated": "2026-12-30T13:45:29Z"
  },
  "Simon Willison": {
   "seen": [
    "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
    "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
    "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "https://simonwillison.net/2026/Dec/18/hang-xu/",
    "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
    "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
    "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -766,9 +765,10 @@
    "https://simonwillison.net/2026/Dec/27/hn-51072289/",
    "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
    "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "https://simonwillison.net/2026/Dec/30/helen-toner/",
    "https://simonwillison.net/2026/Dec/30/jarvis/"
   ],
-  "updated": "2026-12-30T05:14:03Z"
+  "updated": "2026-12-30T13:45:29Z"
  },
  "Евгений Кузнецов": {
   "seen": [
@@ -777,7 +777,6 @@
    "https://eugenykuznetsov.substack.com/p/220",
    "https://eugenykuznetsov.substack.com/p/2d6",
    "https://eugenykuznetsov.substack.com/p/439",
-   "https://eugenykuznetsov.substack.com/p/4cd",
    "https://eugenykuznetsov.substack.com/p/4f3",
    "https://eugenykuznetsov.substack.com/p/541",
    "https://eugenykuznetsov.substack.com/p/584",
@@ -785,14 +784,15 @@
    "https://eugenykuznetsov.substack.com/p/883",
    "https://eugenykuznetsov.substack.com/p/8c7",
    "https://eugenykuznetsov.substack.com/p/954",
+   "https://eugenykuznetsov.substack.com/p/aa7",
    "https://eugenykuznetsov.substack.com/p/b05",
-   "https://eugenykuznetsov.substack.com/p/c",
    "https://eugenykuznetsov.substack.com/p/c29",
    "https://eugenykuznetsov.substack.com/p/c85",
    "https://eugenykuznetsov.substack.com/p/e48",
    "https://eugenykuznetsov.substack.com/p/eve-online-google-deepmind-ccpfenris",
-   "https://eugenykuznetsov.substack.com/p/f2b"
+   "https://eugenykuznetsov.substack.com/p/f2b",
+   "https://eugenykuznetsov.substack.com/p/f32"
   ],
-  "updated": "2026-12-26T12:33:10Z"
+  "updated": "2026-12-30T13:45:30Z"
  }
 }
