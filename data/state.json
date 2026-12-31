@@ -215,7 +215,7 @@
    "https://openrouter.ai/blog/tutorials/use-openrouter-models-in-cursor-try-it-with-moonshot-ais-kimi-k2/",
    "https://openrouter.ai/blog/tutorials/video-generation-api/"
   ],
-  "updated": "2026-12-31T13:58:17Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "alphaXiv Trending": {
   "seen": [
@@ -238,7 +238,7 @@
    "https://arxiv.org/abs/2612.49083",
    "https://arxiv.org/abs/2612.49111"
   ],
-  "updated": "2026-12-31T13:58:17Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "Claude Academy": {
   "seen": [
@@ -275,7 +275,7 @@
    "https://academy.claude.com/courses/teaching-ai-fluency",
    "https://academy.claude.com/courses/tool-use-with-the-messages-api"
   ],
-  "updated": "2026-12-31T13:58:17Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "Anthropic Research": {
   "seen": [
@@ -525,7 +525,7 @@
    "https://www.anthropic.com/research/your-thoughts-on-ai",
    "https://www.anthropic.com/research/zero-days"
   ],
-  "updated": "2026-12-31T13:58:17Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "Google DeepMind": {
   "seen": [
@@ -630,7 +630,7 @@
    "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
    "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks/"
   ],
-  "updated": "2026-12-31T13:58:17Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "Hugging Face": {
   "seen": [
@@ -653,6 +653,7 @@
    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "https://huggingface.co/blog/agent-evals-on-the-hub",
    "https://huggingface.co/blog/agentic-evals",
+   "https://huggingface.co/blog/agentic-resource-discovery",
    "https://huggingface.co/blog/allenai/benchmirt",
    "https://huggingface.co/blog/allenai/molmo3-vllm",
    "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
@@ -708,7 +709,6 @@
    "https://huggingface.co/blog/phonon-15-languages",
    "https://huggingface.co/blog/phonon-small",
    "https://huggingface.co/blog/phonon-tts",
-   "https://huggingface.co/blog/pwc-search",
    "https://huggingface.co/blog/qvac/botpsy",
    "https://huggingface.co/blog/qvac/transcribepsy2",
    "https://huggingface.co/blog/qwen4",
@@ -735,7 +735,7 @@
    "https://huggingface.co/blog/voice-code-bench",
    "https://huggingface.co/blog/webgpu-kernels"
   ],
-  "updated": "2026-12-31T13:58:18Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "Simon Willison": {
   "seen": [
@@ -770,7 +770,7 @@
    "https://simonwillison.net/2026/Dec/30/helen-toner/",
    "https://simonwillison.net/2026/Dec/30/jarvis/"
   ],
-  "updated": "2026-12-31T13:58:18Z"
+  "updated": "2026-12-31T23:13:15Z"
  },
  "Евгений Кузнецов": {
   "seen": [
